@@ -95,16 +95,28 @@
     "monkey": 1000.0,
     "sok-trade": 1000.0
    }
+  },
+  {
+   "ts": "2027-01-01T22:03:50.577289+00:00",
+   "symbol": "RNVDAUSDT",
+   "price": 134.21,
+   "council_score": -0.16599999999999998,
+   "equity": {
+    "council": 995.16,
+    "buy-and-hold": 972.87,
+    "monkey": 1000.0,
+    "sok-trade": 1000.0
+   }
   }
  ],
  "latest": {
-  "ts": "2027-01-01T21:03:37.656025+00:00",
-  "symbol": "XAUTUSDT",
-  "price": 3564.6,
-  "council_score": 0.030000000000000006,
+  "ts": "2027-01-01T22:03:50.577289+00:00",
+  "symbol": "RNVDAUSDT",
+  "price": 134.21,
+  "council_score": -0.16599999999999998,
   "equity": {
-   "council": 998.61,
-   "buy-and-hold": 989.09,
+   "council": 995.16,
+   "buy-and-hold": 972.87,
    "monkey": 1000.0,
    "sok-trade": 1000.0
   }
