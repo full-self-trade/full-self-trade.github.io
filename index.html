@@ -43,8 +43,19 @@
   <a href="https://www.bitget.com/en/referral/register?from=referral&clacCode=P0MW45AY">Bitget</a> ·
   <a href="https://join.robinhood.com/eu_crypto/hood-a5f9f882f/">Robinhood Europe</a></p>
 
+  <div id="league"></div>
   <footer>Paper trading research. Not financial advice. Part of the
   <a href="https://www.sok.lv">sok.lv</a> network.</footer>
 </main>
+<script>
+fetch('league.json').then(r=>r.json()).then(d=>{
+  if(!d.latest) return;
+  const rows = Object.entries(d.latest.equity)
+    .sort((a,b)=>b[1]-a[1])
+    .map(([n,v])=>`<tr><td>${n}</td><td>$${v.toFixed(2)}</td></tr>`).join('');
+  document.getElementById('league').innerHTML =
+    `<h2>Paper league</h2><p>${d.latest.symbol} @ ${d.latest.price} · council ${d.latest.council_score} · ${d.latest.ts}</p><table>${rows}</table>`;
+}).catch(()=>{});
+</script>
 </body>
 </html>
