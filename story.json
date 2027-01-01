@@ -20,6 +20,13 @@
    "price": 135.26,
    "title": "RNVDAUSDT at 135.26: council +0.01",
    "body": "macro: +0.00 \u2014 Flat price, near-zero intraday range, and negligible volume provide no macro conviction on rates, the dollar, or risk appetite.\nonchain: +0.00 \u2014 Negligible quote volume and a tight range indicate flat exchange flows with no whale accumulation or distribution, leaving the on-chain signal neutral.\nsentiment: +0.00 \u2014 The price rose marginally on low volume, indicating neutral sentiment.\ntechnical: +0.05 \u2014 Extremely tight range and micro-volume signal illiquid stagnation with negligible directional edge.\nnews: +0.00 \u2014 Price is flat with negligible volume, indicating no meaningful trading interest or directional signal.\nTable: council $1,000.00, monkey $1,000.00, sok-trade $1,000.00, buy-and-hold $991.20.\nThe monkey says nothing. To be continued."
+  },
+  {
+   "ts": "2027-01-01T17:04:52.856406+00:00",
+   "symbol": "RTSLAUSDT",
+   "price": 393.95,
+   "title": "RTSLAUSDT at 393.95: council -0.08",
+   "body": "macro: -0.50 \u2014 2.66% rise on $3.9k volume with a 0.15-cent range signals extremely low conviction and a high probability of reversal.\nonchain: +0.00 \u2014 Price nudged up 2.66% inside a tight 393.94\u2013394.09 band with only $3,961 volume, showing minimal conviction.\nsentiment: +0.00 \u2014 A modest 2.66% rise within a tight range and low volume suggests neutral market sentiment.\ntechnical: +0.10 \u2014 Modest positive 24h change, but tight range and negligible volume imply weak conviction.\nnews: +0.00 \u2014 The modest gain lacks volume and intraday range, signaling no meaningful market conviction.\nTable: council $1,000.00, monkey $1,000.00, sok-trade $1,000.00, buy-and-hold $995.74.\nThe monkey says nothing. To be continued."
   }
  ]
 }

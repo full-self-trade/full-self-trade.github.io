@@ -35,20 +35,32 @@
     "monkey": 1000.0,
     "sok-trade": 1000.0
    }
+  },
+  {
+   "ts": "2027-01-01T17:04:52.856406+00:00",
+   "symbol": "RTSLAUSDT",
+   "price": 393.95,
+   "council_score": -0.08,
+   "equity": {
+    "council": 1000.0,
+    "buy-and-hold": 995.74,
+    "monkey": 1000.0,
+    "sok-trade": 1000.0
+   }
   }
  ],
  "latest": {
-  "ts": "2027-01-01T16:03:36.057299+00:00",
-  "symbol": "RNVDAUSDT",
-  "price": 135.26,
-  "council_score": 0.01,
+  "ts": "2027-01-01T17:04:52.856406+00:00",
+  "symbol": "RTSLAUSDT",
+  "price": 393.95,
+  "council_score": -0.08,
   "equity": {
    "council": 1000.0,
-   "buy-and-hold": 991.2,
+   "buy-and-hold": 995.74,
    "monkey": 1000.0,
    "sok-trade": 1000.0
   }
  },
  "paper_fees_paid": 1.0,
- "fills": 4
+ "fills": 5
 }
