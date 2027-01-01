@@ -71,20 +71,32 @@
     "monkey": 1000.0,
     "sok-trade": 1000.0
    }
+  },
+  {
+   "ts": "2027-01-01T20:04:33.382175+00:00",
+   "symbol": "SOLUSDT",
+   "price": 60.83,
+   "council_score": 0.32999999999999996,
+   "equity": {
+    "council": 999.75,
+    "buy-and-hold": 995.42,
+    "monkey": 1000.0,
+    "sok-trade": 1000.0
+   }
   }
  ],
  "latest": {
-  "ts": "2027-01-01T19:03:55.715934+00:00",
-  "symbol": "ETHUSDT",
-  "price": 1612.27,
-  "council_score": 0.6,
+  "ts": "2027-01-01T20:04:33.382175+00:00",
+  "symbol": "SOLUSDT",
+  "price": 60.83,
+  "council_score": 0.32999999999999996,
   "equity": {
-   "council": 999.85,
-   "buy-and-hold": 992.18,
+   "council": 999.75,
+   "buy-and-hold": 995.42,
    "monkey": 1000.0,
    "sok-trade": 1000.0
   }
  },
- "paper_fees_paid": 1.1,
- "fills": 8
+ "paper_fees_paid": 1.19,
+ "fills": 9
 }
