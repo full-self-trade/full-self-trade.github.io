@@ -1,3 +1,11 @@
 {
- "episodes": []
+ "episodes": [
+  {
+   "ts": "2027-01-01T14:03:49.809699+00:00",
+   "symbol": "SOLUSDT",
+   "price": 61.02,
+   "title": "SOLUSDT at 61.02: council -0.36",
+   "body": "macro: -0.65 \u2014 Price sits just under the midpoint and has fallen 2.5% on high volume, indicating bearish pressure.\nonchain: -0.30 \u2014 Negative 24h change and $21.8M quote volume imply bearish pressure, though the range shows limited conviction.\nsentiment: -0.30 \u2014 SOLUSDT's modest 2.54% decline and price near the lower end of its range indicate mild bearish sentiment.\ntechnical: -0.25 \u2014 Slightly negative 24h momentum with price hovering near the daily midpoint suggests weak bearish pressure without a clear directional trend.\nnews: -0.30 \u2014 SOLUSDT dropped 2.54% in 24h, trading near the middle of its 59.05-63.07 range with moderate volume.\nTable: council $1,000.00, monkey $1,000.00, sok-trade $1,000.00, buy-and-hold $998.52.\nThe monkey says nothing. To be continued."
+  }
+ ]
 }

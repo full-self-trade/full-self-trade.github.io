@@ -1,6 +1,30 @@
 {
- "cycles": [],
- "latest": null,
- "paper_fees_paid": 0.0,
- "fills": 0
+ "cycles": [
+  {
+   "ts": "2027-01-01T14:03:49.809699+00:00",
+   "symbol": "SOLUSDT",
+   "price": 61.02,
+   "council_score": -0.36,
+   "equity": {
+    "council": 1000.0,
+    "buy-and-hold": 998.52,
+    "monkey": 1000.0,
+    "sok-trade": 1000.0
+   }
+  }
+ ],
+ "latest": {
+  "ts": "2027-01-01T14:03:49.809699+00:00",
+  "symbol": "SOLUSDT",
+  "price": 61.02,
+  "council_score": -0.36,
+  "equity": {
+   "council": 1000.0,
+   "buy-and-hold": 998.52,
+   "monkey": 1000.0,
+   "sok-trade": 1000.0
+  }
+ },
+ "paper_fees_paid": 0.99,
+ "fills": 2
 }
