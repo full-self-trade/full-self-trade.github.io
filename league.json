@@ -96,5 +96,7 @@
    "monkey": 1000.0,
    "sok-trade": 1000.0
   }
- }
+ },
+ "paper_fees_paid": 6.93,
+ "fills": 7
 }

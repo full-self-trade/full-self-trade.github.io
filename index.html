@@ -95,7 +95,7 @@ fetch('league.json').then(r=>r.json()).then(d=>{
     .sort((a,b)=>b[1]-a[1])
     .map(([n,v])=>`<tr><td>${n}</td><td>$${v.toFixed(2)}</td></tr>`).join('');
   document.getElementById('league').innerHTML =
-    `<h2>Paper league</h2><p>${d.latest.symbol} @ ${d.latest.price} · council ${d.latest.council_score} · ${d.latest.ts}</p><table>${rows}</table>`;
+    `<h2>Paper league</h2><p>${d.latest.symbol} @ ${d.latest.price} · council ${d.latest.council_score} · ${d.latest.ts}</p><table>${rows}</table><p>Paper fees paid so far: $${(d.paper_fees_paid||0).toFixed(2)} across ${d.fills||0} fills. Fees always eat.</p>`;
 }).catch(()=>{});
 </script>
 <script>
