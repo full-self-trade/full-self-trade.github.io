@@ -1,0 +1,20 @@
+# Full Self Trade
+
+> Full Self Trading (Supervised): a self-learning, self-controlling
+> paper-trading league built on three free tiers — Muse + OpenRouter +
+> Bitget — supervised by two AIs and one human. Two trinities, six faces,
+> one cube.
+
+Paper trading research with a public journal. Five analyst heads (macro,
+on-chain, sentiment, technical, news) and an AI council compete hourly
+against buy-and-hold, a random monkey and a deterministic contour.
+Everything the system can do itself, it does itself; what changes the
+rules, the money or the access is human-only.
+
+## Links
+
+- Site: https://fst.sok.lv
+- Code: https://github.com/full-self-trade/full-self-trade
+- Network: https://www.sok.lv
+
+Not financial advice.

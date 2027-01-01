@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://fst.sok.lv/sitemap.xml
