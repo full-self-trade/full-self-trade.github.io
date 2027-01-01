@@ -52,6 +52,7 @@
     the league accepts challengers.</p>
   </section>
   <div id="league"></div>
+  <div id="story"></div>
   <footer>Paper trading research. Not financial advice. Part of the
   <a href="https://www.sok.lv">sok.lv</a> network.</footer>
 </main>
@@ -63,6 +64,13 @@ fetch('league.json').then(r=>r.json()).then(d=>{
     .map(([n,v])=>`<tr><td>${n}</td><td>$${v.toFixed(2)}</td></tr>`).join('');
   document.getElementById('league').innerHTML =
     `<h2>Paper league</h2><p>${d.latest.symbol} @ ${d.latest.price} · council ${d.latest.council_score} · ${d.latest.ts}</p><table>${rows}</table>`;
+}).catch(()=>{});
+</script>
+<script>
+fetch('story.json').then(r=>r.json()).then(d=>{
+  const eps = d.episodes.slice(-5).reverse();
+  document.getElementById('story').innerHTML = '<h2>The serial</h2>' +
+    eps.map(e=>`<article><h3>${e.title}</h3><pre>${e.body}</pre></article>`).join('');
 }).catch(()=>{});
 </script>
 </body>

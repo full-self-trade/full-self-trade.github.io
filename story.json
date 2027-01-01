@@ -1,0 +1,53 @@
+{
+ "episodes": [
+  {
+   "ts": "2027-01-01T12:34:15.647636+00:00",
+   "symbol": "BTCUSDT",
+   "price": 49435.19,
+   "title": "BTCUSDT at 49,435.19: council +0.00",
+   "body": "Table: council $1,000.00, monkey $1,000.00, sok-trade $1,000.00, buy-and-hold $998.52.\nThe monkey says nothing. To be continued."
+  },
+  {
+   "ts": "2027-01-01T12:53:23.253982+00:00",
+   "symbol": "BTCUSDT",
+   "price": 49324.67,
+   "title": "BTCUSDT at 49,324.67: council +0.00",
+   "body": "macro: +0.00 \u2014 awaiting phase-1 agent wiring\nonchain: +0.00 \u2014 awaiting phase-1 agent wiring\nsentiment: +0.00 \u2014 awaiting phase-1 agent wiring\ntechnical: +0.00 \u2014 awaiting phase-1 agent wiring\nnews: +0.00 \u2014 awaiting phase-1 agent wiring\nTable: council $1,000.00, monkey $1,000.00, sok-trade $1,000.00, buy-and-hold $998.52.\nThe monkey says nothing. To be continued."
+  },
+  {
+   "ts": "2027-01-01T12:54:12.717215+00:00",
+   "symbol": "BTCUSDT",
+   "price": 49322.22,
+   "title": "BTCUSDT at 49,322.22: council +0.00",
+   "body": "macro: +0.00 \u2014 awaiting phase-1 agent wiring\nonchain: +0.00 \u2014 awaiting phase-1 agent wiring\nsentiment: +0.00 \u2014 awaiting phase-1 agent wiring\ntechnical: +0.00 \u2014 awaiting phase-1 agent wiring\nnews: +0.00 \u2014 awaiting phase-1 agent wiring\nTable: council $1,000.00, monkey $1,000.00, sok-trade $1,000.00, buy-and-hold $998.52.\nThe monkey says nothing. To be continued."
+  },
+  {
+   "ts": "2027-01-01T13:03:18.554402+00:00",
+   "symbol": "BTCUSDT",
+   "price": 49424.01,
+   "title": "BTCUSDT at 49,424.01: council +0.00",
+   "body": "macro: +0.00 \u2014 awaiting phase-1 agent wiring\nonchain: +0.00 \u2014 awaiting phase-1 agent wiring\nsentiment: +0.00 \u2014 awaiting phase-1 agent wiring\ntechnical: +0.00 \u2014 awaiting phase-1 agent wiring\nnews: +0.00 \u2014 awaiting phase-1 agent wiring\nTable: council $1,000.00, monkey $1,000.00, sok-trade $1,000.00, buy-and-hold $998.52.\nThe monkey says nothing. To be continued."
+  },
+  {
+   "ts": "2027-01-01T13:03:53.952569+00:00",
+   "symbol": "BTCUSDT",
+   "price": 49421.34,
+   "title": "BTCUSDT at 49,421.34: council +0.00",
+   "body": "macro: +0.00 \u2014 agent unavailable: TypeError\nonchain: +0.00 \u2014 agent unavailable: TypeError\nsentiment: +0.00 \u2014 agent unavailable: TypeError\ntechnical: +0.00 \u2014 agent unavailable: TypeError\nnews: +0.00 \u2014 agent unavailable: TypeError\nTable: council $1,000.00, monkey $1,000.00, sok-trade $1,000.00, buy-and-hold $998.52.\nThe monkey says nothing. To be continued."
+  },
+  {
+   "ts": "2027-01-01T13:04:56.456869+00:00",
+   "symbol": "BTCUSDT",
+   "price": 49433.06,
+   "title": "BTCUSDT at 49,433.06: council -0.12",
+   "body": "macro: -0.60 \u2014 Strong dollar and rising rates dampen risk appetite, pressuring BTC.\nonchain: +0.00 \u2014 No on\u2011chain data provided to assess the price.\nsentiment: +0.00 \u2014 Price is stable with no evident strong momentum.\ntechnical: +0.00 \u2014 Price alone lacks trend, momentum, and volatility context for a directional signal.\nnews: +0.00 \u2014 No live news access; baseline neutral stance at current BTC level.\nTable: council $1,000.00, monkey $1,000.00, sok-trade $1,000.00, buy-and-hold $998.52.\nThe monkey says nothing. To be continued."
+  },
+  {
+   "ts": "2027-01-01T13:18:11.305608+00:00",
+   "symbol": "ETHUSDT",
+   "price": 1621.07,
+   "title": "ETHUSDT at 1,621.07: council -0.26",
+   "body": "macro: -0.20 \u2014 Higher rates and strong dollar weigh on risk assets despite decent volume.\nonchain: -0.40 \u2014 Slightly negative price action combined with low volatility suggests a period of distribution or consolidation near the lower end of the 24h range.\nsentiment: -0.30 \u2014 Slight bearish pressure evident from the modest decline and lower volume.\ntechnical: -0.20 \u2014 Mild 24h downtrend with soft momentum and modest volume outweighs the intraday bounce into the upper half of the range, keeping the technical bias slightly bearish.\nnews: -0.20 \u2014 ETH shows mild bearish pressure from a slight 24h decline but holds above the daily range midpoint with steady volume.\nTable: council $1,000.00, monkey $1,000.00, sok-trade $1,000.00, buy-and-hold $998.52.\nThe monkey says nothing. To be continued."
+  }
+ ]
+}
