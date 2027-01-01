@@ -13,6 +13,13 @@
    "price": 3565.52,
    "title": "XAUTUSDT at 3,565.52: council -0.14",
    "body": "macro: -0.10 \u2014 XAUT is modestly down and range-bound with average volume, indicating slight bearish bias but no conviction.\nonchain: -0.20 \u2014 Slight downside with modest volume, indicating cautious bearish sentiment.\nsentiment: -0.20 \u2014 Slightly bearish intraday: 24h change is -0.4% and price sits below the range midpoint despite high volume.\ntechnical: -0.20 \u2014 Price sits below the 24h midpoint with mild negative momentum and no strong volatility signal, leaning slightly bearish.\nnews: +0.00 \u2014 Price is marginally lower with modest volume, suggesting a neutral short\u2011term outlook.\nTable: council $1,000.00, monkey $1,000.00, sok-trade $1,000.00, buy-and-hold $990.07.\nThe monkey says nothing. To be continued."
+  },
+  {
+   "ts": "2027-01-01T16:03:36.057299+00:00",
+   "symbol": "RNVDAUSDT",
+   "price": 135.26,
+   "title": "RNVDAUSDT at 135.26: council +0.01",
+   "body": "macro: +0.00 \u2014 Flat price, near-zero intraday range, and negligible volume provide no macro conviction on rates, the dollar, or risk appetite.\nonchain: +0.00 \u2014 Negligible quote volume and a tight range indicate flat exchange flows with no whale accumulation or distribution, leaving the on-chain signal neutral.\nsentiment: +0.00 \u2014 The price rose marginally on low volume, indicating neutral sentiment.\ntechnical: +0.05 \u2014 Extremely tight range and micro-volume signal illiquid stagnation with negligible directional edge.\nnews: +0.00 \u2014 Price is flat with negligible volume, indicating no meaningful trading interest or directional signal.\nTable: council $1,000.00, monkey $1,000.00, sok-trade $1,000.00, buy-and-hold $991.20.\nThe monkey says nothing. To be continued."
   }
  ]
 }
