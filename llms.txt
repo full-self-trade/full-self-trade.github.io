@@ -18,3 +18,8 @@ rules, the money or the access is human-only.
 - Network: https://www.sok.lv
 
 Not financial advice.
+
+## Live data
+- League table: https://fst.sok.lv/league.json
+- The serial (hourly episodes): https://fst.sok.lv/story.json
+- Challenge: Beat the monkey — five AI heads vs a random monkey, in public.
