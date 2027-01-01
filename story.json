@@ -62,6 +62,13 @@
    "price": 134.21,
    "title": "RNVDAUSDT at 134.21: council -0.17",
    "body": "macro: -0.15 \u2014 Mild risk-off drift with thin $749K volume and price pinned near the lower half of the range, pointing to cautious macro appetite but no decisive dollar/rates shock.\nonchain: -0.10 \u2014 Price sits just below the day's midpoint on muted $749k volume with no visible exchange-flow or whale signals, so on-chain posture is neutral-to-slightly-soft.\nsentiment: -0.08 \u2014 Thin $749K volume with a slight -0.53% drift and narrow range signals muted, mildly cautious sentiment rather than conviction.\ntechnical: -0.20 \u2014 Slight negative 24h drift, price near range low, and modest volatility, indicating mild bearishness.\nnews: -0.30 \u2014 Slight decline with modest volume suggests cautious bearish sentiment.\nTable: monkey $1,000.00, sok-trade $1,000.00, council $995.16, buy-and-hold $972.87.\nThe monkey says nothing. To be continued."
+  },
+  {
+   "ts": "2027-01-01T23:03:26.609006+00:00",
+   "symbol": "RTSLAUSDT",
+   "price": 391.12,
+   "title": "RTSLAUSDT at 391.12: council +0.05",
+   "body": "macro: -0.15 \u2014 Price is pinned at the bottom of its 24h range on thin $268k volume with flat momentum, signaling weak risk appetite and no macro tailwind.\nonchain: -0.20 \u2014 Price sits at the daily low with negligible gains and thin quote volume, signaling weak demand and low on-chain conviction.\nsentiment: +0.20 \u2014 Slight positive momentum with modest volume.\ntechnical: -0.10 \u2014 Price sits at the 24h low with negligible gains and modest volume, signaling a neutral-to-weak bias.\nnews: +0.60 \u2014 Slight positive momentum with modest volume and a narrow recent range.\nTable: monkey $1,000.00, sok-trade $1,000.00, council $993.59, buy-and-hold $964.27.\nThe monkey says nothing. To be continued."
   }
  ]
 }
