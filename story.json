@@ -118,6 +118,13 @@
    "price": 46865.67,
    "title": "BTCUSDT at 46,865.67: council -0.63",
    "body": "macro: -1.00 \u2014 BTC\u2019s 4.8% drop signals risk\u2011off pressure amid a firm dollar and rising rates.\nonchain: -0.60 \u2014 Negative 24h change with wide range and ~$297M quote volume suggests bearish pressure.\nsentiment: -0.50 \u2014 BTC is down 4.8% on the day and trades near the range low, with high volume, indicating bearish sentiment.\ntechnical: -0.40 \u2014 BTCUSDT is down 4.8% and sits closer to the lower range bound, indicating bearish momentum.\nnews: -0.60 \u2014 BTC fell 4.8% and trades near the bottom of its range after reversing from the ~49.7k high, signaling bearish momentum in the news flow.\nTable: monkey $1,000.00, sok-trade $1,000.00, council $990.93, buy-and-hold $940.07.\nThe monkey says nothing. To be continued."
+  },
+  {
+   "ts": "2027-01-02T07:04:34.895087+00:00",
+   "symbol": "ETHUSDT",
+   "price": 1525.4,
+   "title": "ETHUSDT at 1,525.40: council -0.55",
+   "body": "macro: -0.55 \u2014 ETH's sharp 4.84% drop on elevated volume signals risk-off pressure and weak short-term appetite despite trading near the lower end of its range.\nonchain: -0.50 \u2014 Bearish 24h change, price near range low, and high quote volume indicate downside pressure.\nsentiment: -0.60 \u2014 ETH is down 4.84% over 24h and trading near the daily low, signaling bearish pressure and weak buyer demand.\ntechnical: -0.50 \u2014 Price tests the lower third of its 24h range with pronounced bearish momentum, indicating short-term downside bias.\nnews: -0.70 \u2014 ETH is down nearly 5% in 24h and trading near the daily low, signaling strong short-term bearish pressure.\nTable: monkey $1,000.00, sok-trade $1,000.00, council $990.93, buy-and-hold $940.72.\nThe monkey says nothing. To be continued."
   }
  ]
 }
