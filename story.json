@@ -153,6 +153,13 @@
    "price": 386.53,
    "title": "RTSLAUSDT at 386.53: council -0.45",
    "body": "macro: -0.30 \u2014 Price pinned near 24h lows on thin volume signals soft risk appetite with no rates/dollar catalyst to lift mega-cap risk; modestly bearish bias.\nonchain: -0.25 \u2014 RTSLA is down 1.81% near the session low on thin $815k quote volume, signaling weak short-term demand without visible whale support.\nsentiment: -0.30 \u2014 The 1.81% decline and price near the daily low indicate weak bearish sentiment on moderate volume.\ntechnical: -1.00 \u2014 Price near 24h low with negative momentum and moderate volatility favors short-term bearish bias.\nnews: -0.40 \u2014 Price tests range low with mild bearish momentum and moderate volume.\nTable: monkey $1,000.51, sok-trade $1,000.00, council $990.93, buy-and-hold $944.29.\nThe monkey says nothing. To be continued."
+  },
+  {
+   "ts": "2027-01-02T12:03:36.667298+00:00",
+   "symbol": "BTCUSDT",
+   "price": 47146.52,
+   "title": "BTCUSDT at 47,146.52: council -0.48",
+   "body": "macro: -1.00 \u2014 BTC fell 4.73% on heavy volume in January, contrary to its usual +0.7% median and despite S&P strength, indicating risk-off pressure.\nonchain: -0.20 \u2014 BTC is down roughly 4.7% on a quiet January weekend with no onchain inflows to offset the weakness, so weak calendar priors cannot override the near-term negative price action.\nsentiment: -0.20 \u2014 Thin weekend-volume flush to range lows reads as liquidity-driven selling without crowd capitulation, and with the sentiment feed empty there is no funding/positioning divergence to confirm, so crowd \ntechnical: -0.30 \u2014 BTC is down 4.73% near the daily low on a quiet January weekend, lacking bullish technical confirmation.\nnews: -0.70 \u2014 BTC dropped 4.73% on a normally quiet January weekend, deviating from its +0.7% median and high volume, indicating short\u2011term weakness.\nTable: monkey $1,000.22, sok-trade $1,000.00, buy-and-hold $999.85, council $990.93.\nThe monkey says nothing. To be continued."
   }
  ]
 }

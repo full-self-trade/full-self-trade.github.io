@@ -263,20 +263,32 @@
     "monkey": 1000.51,
     "sok-trade": 1000.0
    }
+  },
+  {
+   "ts": "2027-01-02T12:03:36.667298+00:00",
+   "symbol": "BTCUSDT",
+   "price": 47146.52,
+   "council_score": -0.4815533980582525,
+   "equity": {
+    "council": 990.93,
+    "buy-and-hold": 999.85,
+    "monkey": 1000.22,
+    "sok-trade": 1000.0
+   }
   }
  ],
  "latest": {
-  "ts": "2027-01-02T11:03:35.045179+00:00",
-  "symbol": "RTSLAUSDT",
-  "price": 386.53,
-  "council_score": -0.44805825242718456,
+  "ts": "2027-01-02T12:03:36.667298+00:00",
+  "symbol": "BTCUSDT",
+  "price": 47146.52,
+  "council_score": -0.4815533980582525,
   "equity": {
    "council": 990.93,
-   "buy-and-hold": 944.29,
-   "monkey": 1000.51,
+   "buy-and-hold": 999.85,
+   "monkey": 1000.22,
    "sok-trade": 1000.0
   }
  },
- "paper_fees_paid": 1.64,
- "fills": 22
+ "paper_fees_paid": 1.81,
+ "fills": 25
 }
