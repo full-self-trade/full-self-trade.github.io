@@ -132,6 +132,13 @@
    "price": 57.18,
    "title": "SOLUSDT at 57.18: council -0.58",
    "body": "macro: -0.40 \u2014 SOL is down 5% and pinned near the 24h low on soft volume, signaling risk-off pressure and weak appetite for high-beta crypto.\nonchain: -0.70 \u2014 SOL trades at the lower bound of its 24-hour range after a 5.08% decline, indicating heavy distribution and bearish short-term flow.\nsentiment: -0.60 \u2014 Price pinned at the 24h low after a -5% slide on thin volume shows sellers in control and elevated fear with no dip-buying support.\ntechnical: -0.60 \u2014 Price is pinned at the 24h low (57.16) after a -5% slide, showing sustained bearish momentum with no dip-buying support and elevated range volatility favoring sellers.\nnews: -0.60 \u2014 SOLUSDT is down about 5% with a tight range near its lows, indicating bearish momentum and weak buying pressure.\nTable: sok-trade $1,000.00, monkey $999.85, council $990.93, buy-and-hold $936.18.\nThe monkey says nothing. To be continued."
+  },
+  {
+   "ts": "2027-01-02T09:06:46.183337+00:00",
+   "symbol": "XAUTUSDT",
+   "price": 3545.72,
+   "title": "XAUTUSDT at 3,545.72: council -0.26",
+   "body": "macro: -0.59 \u2014 The asset is down 0.59% and trades near the low of its range, indicating bearish momentum.\nonchain: -0.20 \u2014 Slight bearish bias from negative 24h change, with tight on-chain range indicating consolidation.\nsentiment: -0.18 \u2014 Slight downside and thin volume suggest weak bearish sentiment without conviction.\ntechnical: +0.00 \u2014 Slightly bearish with modest volatility and average volume.\nnews: -0.30 \u2014 XAUT/USDT fell 0.59% over 24h inside a tight range with solid volume, hinting at minor bearish pressure.\nTable: monkey $1,000.48, sok-trade $1,000.00, council $990.93, buy-and-hold $943.31.\nThe monkey says nothing. To be continued."
   }
  ]
 }

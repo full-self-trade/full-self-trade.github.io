@@ -227,20 +227,32 @@
     "monkey": 999.85,
     "sok-trade": 1000.0
    }
+  },
+  {
+   "ts": "2027-01-02T09:06:46.183337+00:00",
+   "symbol": "XAUTUSDT",
+   "price": 3545.72,
+   "council_score": -0.2593877551020408,
+   "equity": {
+    "council": 990.93,
+    "buy-and-hold": 943.31,
+    "monkey": 1000.48,
+    "sok-trade": 1000.0
+   }
   }
  ],
  "latest": {
-  "ts": "2027-01-02T08:03:38.087107+00:00",
-  "symbol": "SOLUSDT",
-  "price": 57.18,
-  "council_score": -0.5775510204081632,
+  "ts": "2027-01-02T09:06:46.183337+00:00",
+  "symbol": "XAUTUSDT",
+  "price": 3545.72,
+  "council_score": -0.2593877551020408,
   "equity": {
    "council": 990.93,
-   "buy-and-hold": 936.18,
-   "monkey": 999.85,
+   "buy-and-hold": 943.31,
+   "monkey": 1000.48,
    "sok-trade": 1000.0
   }
  },
- "paper_fees_paid": 1.47,
- "fills": 18
+ "paper_fees_paid": 1.56,
+ "fills": 19
 }
