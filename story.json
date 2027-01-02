@@ -83,6 +83,13 @@
    "price": 1537.9,
    "title": "ETHUSDT at 1,537.90: council -0.44",
    "body": "macro: -0.40 \u2014 ETH is down 3.57% and trading near the daily low, signaling risk-off pressure from rates and dollar strength.\nonchain: -0.35 \u2014 Price sits near the 24h low on elevated quote volume, signaling distribution and likely exchange inflow pressure rather than accumulation.\nsentiment: -0.60 \u2014 Sharp 3.57% drop with price near 24h low signals strong selling pressure and fear-driven momentum.\ntechnical: -0.35 \u2014 Price is down 3.57% and near the bottom of the 24h range, signaling bearish momentum with elevated volatility despite possible support near 1525.\nnews: -0.50 \u2014 ETH is down 3.57% over 24h and trading near its daily low, signaling near-term bearish pressure.\nTable: monkey $1,000.00, sok-trade $1,000.00, council $990.24, buy-and-hold $943.66.\nThe monkey says nothing. To be continued."
+  },
+  {
+   "ts": "2027-01-02T02:03:38.407115+00:00",
+   "symbol": "SOLUSDT",
+   "price": 58.19,
+   "title": "SOLUSDT at 58.19: council -0.73",
+   "body": "macro: -1.00 \u2014 Risk\u2011off pressure drives SOL lower amid broader crypto sell\u2011off.\nonchain: -1.00 \u2014 Price decline with modest volume suggests cautious bearish sentiment.\nsentiment: -0.30 \u2014 SOL's 2.41% slide with price pinned in the lower quarter of its 24h range on modest volume reflects cautious, mildly fearful sentiment.\ntechnical: -0.40 \u2014 Price sits near the lower quarter of its 24h range with modest bearish momentum, indicating short-term downside bias.\nnews: -1.00 \u2014 SOL is down over 2% with modest volume, indicating bearish pressure.\nTable: monkey $1,000.00, sok-trade $1,000.00, council $990.93, buy-and-hold $952.56.\nThe monkey says nothing. To be continued."
   }
  ]
 }
