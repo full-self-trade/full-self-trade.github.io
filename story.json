@@ -125,6 +125,13 @@
    "price": 1525.4,
    "title": "ETHUSDT at 1,525.40: council -0.55",
    "body": "macro: -0.55 \u2014 ETH's sharp 4.84% drop on elevated volume signals risk-off pressure and weak short-term appetite despite trading near the lower end of its range.\nonchain: -0.50 \u2014 Bearish 24h change, price near range low, and high quote volume indicate downside pressure.\nsentiment: -0.60 \u2014 ETH is down 4.84% over 24h and trading near the daily low, signaling bearish pressure and weak buyer demand.\ntechnical: -0.50 \u2014 Price tests the lower third of its 24h range with pronounced bearish momentum, indicating short-term downside bias.\nnews: -0.70 \u2014 ETH is down nearly 5% in 24h and trading near the daily low, signaling strong short-term bearish pressure.\nTable: monkey $1,000.00, sok-trade $1,000.00, council $990.93, buy-and-hold $940.72.\nThe monkey says nothing. To be continued."
+  },
+  {
+   "ts": "2027-01-02T08:03:38.087107+00:00",
+   "symbol": "SOLUSDT",
+   "price": 57.18,
+   "title": "SOLUSDT at 57.18: council -0.58",
+   "body": "macro: -0.40 \u2014 SOL is down 5% and pinned near the 24h low on soft volume, signaling risk-off pressure and weak appetite for high-beta crypto.\nonchain: -0.70 \u2014 SOL trades at the lower bound of its 24-hour range after a 5.08% decline, indicating heavy distribution and bearish short-term flow.\nsentiment: -0.60 \u2014 Price pinned at the 24h low after a -5% slide on thin volume shows sellers in control and elevated fear with no dip-buying support.\ntechnical: -0.60 \u2014 Price is pinned at the 24h low (57.16) after a -5% slide, showing sustained bearish momentum with no dip-buying support and elevated range volatility favoring sellers.\nnews: -0.60 \u2014 SOLUSDT is down about 5% with a tight range near its lows, indicating bearish momentum and weak buying pressure.\nTable: sok-trade $1,000.00, monkey $999.85, council $990.93, buy-and-hold $936.18.\nThe monkey says nothing. To be continued."
   }
  ]
 }
