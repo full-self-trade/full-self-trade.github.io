@@ -69,6 +69,13 @@
    "price": 391.12,
    "title": "RTSLAUSDT at 391.12: council +0.05",
    "body": "macro: -0.15 \u2014 Price is pinned at the bottom of its 24h range on thin $268k volume with flat momentum, signaling weak risk appetite and no macro tailwind.\nonchain: -0.20 \u2014 Price sits at the daily low with negligible gains and thin quote volume, signaling weak demand and low on-chain conviction.\nsentiment: +0.20 \u2014 Slight positive momentum with modest volume.\ntechnical: -0.10 \u2014 Price sits at the 24h low with negligible gains and modest volume, signaling a neutral-to-weak bias.\nnews: +0.60 \u2014 Slight positive momentum with modest volume and a narrow recent range.\nTable: monkey $1,000.00, sok-trade $1,000.00, council $993.59, buy-and-hold $964.27.\nThe monkey says nothing. To be continued."
+  },
+  {
+   "ts": "2027-01-02T00:03:41.368565+00:00",
+   "symbol": "BTCUSDT",
+   "price": 47277.61,
+   "title": "BTCUSDT at 47,277.61: council -0.63",
+   "body": "macro: -0.50 \u2014 BTC is down 4.31% with a wide range, indicating risk-off pressure.\nonchain: -0.60 \u2014 BTC's -4.31% drop with volume near the 24h low signals short-term bearish dominance.\nsentiment: -0.45 \u2014 BTC trades with bearish momentum, down 4.31% in 24h near the day's low.\ntechnical: -1.00 \u2014 BTC is down 4.31% with negative momentum and high volume, indicating bearish pressure.\nnews: -0.60 \u2014 BTC fell 4.31% on heavy volume, indicating bearish momentum.\nTable: monkey $1,000.00, sok-trade $1,000.00, council $992.21, buy-and-hold $958.44.\nThe monkey says nothing. To be continued."
   }
  ]
 }
