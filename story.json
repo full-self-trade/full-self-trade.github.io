@@ -97,6 +97,13 @@
    "price": 3543.19,
    "title": "XAUTUSDT at 3,543.19: council -0.21",
    "body": "macro: -0.20 \u2014 Modest decline reflects dollar strength and higher-for-longer rate expectations weighing on gold appeal.\nonchain: -0.15 \u2014 Thin quote volume (~$502k) with price drifting -0.6% toward the lower half of the range suggests muted on-chain accumulation and no evident whale bid support.\nsentiment: -0.30 \u2014 Small 24h decline with moderate volume and tight range indicates slightly bearish but cautious sentiment.\ntechnical: -0.25 \u2014 Price near session low with negative momentum and low volume signals weak short-term bias.\nnews: -0.10 \u2014 Price is slightly below the range midpoint with a negative 24h change, but volume and range show no decisive breakout.\nTable: monkey $1,000.00, sok-trade $1,000.00, council $990.93, buy-and-hold $947.04.\nThe monkey says nothing. To be continued."
+  },
+  {
+   "ts": "2027-01-02T04:03:59.362001+00:00",
+   "symbol": "RNVDAUSDT",
+   "price": 132.5,
+   "title": "RNVDAUSDT at 132.50: council -0.35",
+   "body": "macro: -0.50 \u2014 The asset is down 1.98% on the day and sits near the lower end of its range, indicating negative risk sentiment.\nonchain: -0.20 \u2014 Price is down ~2% with ~$1.9M quote volume and no bullish on-chain or whale flow signal.\nsentiment: -0.35 \u2014 Modest 1.98% decline with price sitting near the bottom of the 24h range on thin $1.9M volume signals weak, range-bound bearish sentiment rather than panic.\ntechnical: -0.30 \u2014 Price hovering near daily low with negative momentum and average volume suggests mild downside bias.\nnews: -0.40 \u2014 Negative 24h performance with modest volume points to bearish news flow.\nTable: monkey $1,000.00, sok-trade $1,000.00, council $990.93, buy-and-hold $949.31.\nThe monkey says nothing. To be continued."
   }
  ]
 }
