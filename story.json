@@ -139,6 +139,13 @@
    "price": 3545.72,
    "title": "XAUTUSDT at 3,545.72: council -0.26",
    "body": "macro: -0.59 \u2014 The asset is down 0.59% and trades near the low of its range, indicating bearish momentum.\nonchain: -0.20 \u2014 Slight bearish bias from negative 24h change, with tight on-chain range indicating consolidation.\nsentiment: -0.18 \u2014 Slight downside and thin volume suggest weak bearish sentiment without conviction.\ntechnical: +0.00 \u2014 Slightly bearish with modest volatility and average volume.\nnews: -0.30 \u2014 XAUT/USDT fell 0.59% over 24h inside a tight range with solid volume, hinting at minor bearish pressure.\nTable: monkey $1,000.48, sok-trade $1,000.00, council $990.93, buy-and-hold $943.31.\nThe monkey says nothing. To be continued."
+  },
+  {
+   "ts": "2027-01-02T10:03:27.705763+00:00",
+   "symbol": "RNVDAUSDT",
+   "price": 130.97,
+   "title": "RNVDAUSDT at 130.97: council -0.44",
+   "body": "macro: -0.50 \u2014 Sharp 24h drop and risk-off tone hint at continued downside pressure.\nonchain: -0.20 \u2014 Price is down 3.16% near the 24-hour low on moderate volume, indicating weak short-term demand without visible on-chain buying support.\nsentiment: -0.45 \u2014 Price is down 3.16% and hovering near the 24-hour low, signaling bearish pressure despite moderate volume.\ntechnical: -0.50 \u2014 It has fallen 3.16% and is near the lower limit of its recent range, signaling short\u2011term bearish pressure.\nnews: -0.60 \u2014 Price is down 3.16% with modest volume, signaling bearish momentum.\nTable: monkey $1,000.21, sok-trade $1,000.00, council $990.93, buy-and-hold $940.88.\nThe monkey says nothing. To be continued."
   }
  ]
 }
