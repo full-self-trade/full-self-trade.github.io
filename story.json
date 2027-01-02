@@ -104,6 +104,13 @@
    "price": 132.5,
    "title": "RNVDAUSDT at 132.50: council -0.35",
    "body": "macro: -0.50 \u2014 The asset is down 1.98% on the day and sits near the lower end of its range, indicating negative risk sentiment.\nonchain: -0.20 \u2014 Price is down ~2% with ~$1.9M quote volume and no bullish on-chain or whale flow signal.\nsentiment: -0.35 \u2014 Modest 1.98% decline with price sitting near the bottom of the 24h range on thin $1.9M volume signals weak, range-bound bearish sentiment rather than panic.\ntechnical: -0.30 \u2014 Price hovering near daily low with negative momentum and average volume suggests mild downside bias.\nnews: -0.40 \u2014 Negative 24h performance with modest volume points to bearish news flow.\nTable: monkey $1,000.00, sok-trade $1,000.00, council $990.93, buy-and-hold $949.31.\nThe monkey says nothing. To be continued."
+  },
+  {
+   "ts": "2027-01-02T05:04:32.197797+00:00",
+   "symbol": "RTSLAUSDT",
+   "price": 387.15,
+   "title": "RTSLAUSDT at 387.15: council -0.38",
+   "body": "macro: -0.30 \u2014 Bearish macro pressure with price at the lower range and negative 24h change.\nonchain: -0.30 \u2014 1.22% decline with $593k volume suggests mild selling pressure; on-chain reserves and whale movement data unavailable, keeping stance neutral-bearish.\nsentiment: -0.60 \u2014 Price is down 1.22% with limited upward movement, suggesting bearish sentiment.\ntechnical: -0.40 \u2014 Price is at the 24-hour low with a negative daily change, signaling a short-term bearish bias.\nnews: -0.30 \u2014 Price at 24h low with moderate volume suggests mild selling pressure absent clear catalyst.\nTable: monkey $1,000.00, sok-trade $1,000.00, council $990.93, buy-and-hold $945.10.\nThe monkey says nothing. To be continued."
   }
  ]
 }
